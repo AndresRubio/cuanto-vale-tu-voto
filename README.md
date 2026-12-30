@@ -13,6 +13,8 @@ Valor = (electores por escaño en Madrid) ÷ (electores por escaño en la provin
 
 Solo mide el peso del censo. No tiene en cuenta el efecto de la ley D'Hondt ni la participación.
 
+Mapa: obra derivada de BDLJE [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) [ign.es](https://www.ign.es) (Instituto Geográfico Nacional), a partir del fichero [spain-provinces.geojson](https://github.com/codeforgermany/click_that_hood/blob/main/public/data/spain-provinces.geojson) de click_that_hood (Code for America, MIT), simplificado y con Canarias desplazada.
+
 ## Uso
 
 Es una sola página HTML sin dependencias externas. Ábrela en el navegador o sírvela con cualquier servidor estático.
